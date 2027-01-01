@@ -1,0 +1,4 @@
+Company_Code,Fiscal_Year,Document_Number,Customer_Number,Amount_Company_Code_Currency,Currency
+1000,2025,100001,C100,150000.0,PKR
+1000,2025,100002,C101,250000.0,PKR
+1000,2025,100003,C102,350000.0,PKR
